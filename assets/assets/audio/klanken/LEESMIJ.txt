@@ -1,0 +1,4 @@
+Hier komen de opnames van de letterklanken, bijvoorbeeld p.mp3, aa.mp3, ee.mp3, oe.mp3.
+De bestandsnaam is de letter of lettergroep zoals in de app. Een klank is kort en zuiver:
+/p/ (zonder 'uh' erachter) en niet de letternaam 'pee'. Ontbreekt een bestand, dan leest de stem de letter voor.
+Nodig voor level 1 en 2: i k m s p aa r e v n t ee b oo

@@ -1,0 +1,81 @@
+{
+  "levels": [
+    {
+      "nummer": 1,
+      "naam": "Het kippenhok",
+      "icoon": "🐔",
+      "bestand": "assets/chapter1.json",
+      "gratis": true
+    },
+    {
+      "nummer": 2,
+      "naam": "De stal",
+      "icoon": "🐮",
+      "bestand": "assets/chapter2.json",
+      "gratis": true
+    },
+    {
+      "nummer": 3,
+      "naam": "De weide",
+      "icoon": "🐑",
+      "bestand": "assets/chapter3.json",
+      "gratis": false
+    },
+    {
+      "nummer": 4,
+      "naam": "De molen",
+      "icoon": "🌾",
+      "bestand": "assets/chapter4.json",
+      "gratis": false
+    },
+    {
+      "nummer": 5,
+      "naam": "De boomgaard",
+      "icoon": "🍎",
+      "bestand": "assets/chapter5.json",
+      "gratis": false
+    },
+    {
+      "nummer": 6,
+      "naam": "De vijver",
+      "icoon": "🦆",
+      "bestand": "assets/chapter6.json",
+      "gratis": false
+    },
+    {
+      "nummer": 7,
+      "naam": "De moestuin",
+      "icoon": "🥕",
+      "bestand": "assets/chapter7.json",
+      "gratis": false
+    },
+    {
+      "nummer": 8,
+      "naam": "De hooiberg",
+      "icoon": "🐴",
+      "bestand": "assets/chapter8.json",
+      "gratis": false
+    },
+    {
+      "nummer": 9,
+      "naam": "De markt",
+      "icoon": "🧺",
+      "bestand": "assets/chapter9.json",
+      "gratis": false
+    },
+    {
+      "nummer": 10,
+      "naam": "Het boerenfeest",
+      "icoon": "🎉",
+      "bestand": "assets/chapter10.json",
+      "gratis": false
+    },
+    {
+      "nummer": 11,
+      "naam": "De winterstal",
+      "icoon": "⛄",
+      "bestand": "assets/chapter11.json",
+      "gratis": false
+    }
+  ]
+}
